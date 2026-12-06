@@ -242,6 +242,8 @@ footer .base .thothi-copy{text-align:right}
 }
 @media(max-width:900px){
   .nav .links{display:none}
+  /* Sem os links, quem empurrava o botão para a direita (margin-left:auto) some. */
+  .nav > .btn-primary{margin-left:auto}
   .g3,.g2,.split,.plans{grid-template-columns:1fr}
   .split{gap:36px}
   section{padding:64px 0}
