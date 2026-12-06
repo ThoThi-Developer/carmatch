@@ -7,12 +7,25 @@
 <meta name="description" content="O MatchMotors cruza o estoque da sua loja com o que os clientes das outras lojas da rede procuram, e avisa quando existe negócio. Cadastro pela placa, tabela FIPE, rede com CNPJ verificado.">
 <meta name="theme-color" content="#0D0A09">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta property="og:title" content="MatchMotors">
+<link rel="canonical" href="https://matchmotorsbr.com/">
+<!-- Prévia do link (WhatsApp é o canal dos lojistas). A imagem sai de .og/og.html. -->
+<meta property="og:title" content="MatchMotors — venda entre lojas, sem grupo de WhatsApp">
 <meta property="og:description" content="O carro que a loja ao lado procura pode ser o que está parado no seu pátio.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://matchmotorsbr.com/">
+<meta property="og:site_name" content="MatchMotors">
+<meta property="og:image" content="https://matchmotorsbr.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Selo MM e a frase: Seu carro, na busca de outra loja.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- A fonte do herói (Archivo, latin) pedida JÁ: sem isto o navegador só a descobre
+     depois de baixar o CSS do Google. Se o Google trocar a versão (v25), atualizar
+     este endereço — o mesmo que aparece no bloco "latin" do CSS abaixo. -->
+<link rel="preload" href="https://fonts.gstatic.com/s/archivo/v25/k3kQo8UDI-1M0wlSfdnoLmvDIaI.woff2" as="font" type="font/woff2" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
 <style>
 /* ============================================================
@@ -233,6 +246,8 @@ footer .base .thothi-copy{text-align:right}
 }
 @media(max-width:900px){
   .nav .links{display:none}
+  /* Sem os links, quem empurrava o botão para a direita (margin-left:auto) some. */
+  .nav > .btn-primary{margin-left:auto}
   .g3,.g2,.split,.plans{grid-template-columns:1fr}
   .split{gap:36px}
   section{padding:64px 0}
@@ -259,6 +274,9 @@ footer .base .thothi-copy{text-align:right}
 
 @keyframes mm-rise{from{opacity:0;transform:translate3d(0,18px,0)}to{opacity:1;transform:none}}
 @keyframes mm-fade{from{opacity:0}to{opacity:1}}
+/* Herói: só sobe, já VISÍVEL. Partir de opacity:0 deixava o topo escuro e vazio
+   até ~0,8 s no celular (e é a 1ª coisa que se vê). Ticket de 6-dez. */
+@keyframes mm-lift{from{transform:translate3d(0,18px,0)}to{transform:none}}
 @keyframes mm-sheen{0%{transform:translateX(-120%) skewX(-18deg);opacity:0}
                     12%{opacity:.55}
                     60%{opacity:.35}
@@ -268,11 +286,11 @@ footer .base .thothi-copy{text-align:right}
 @media (prefers-reduced-motion: no-preference){
 
   /* ---- Entrada do herói: a marca chega antes da frase ---- */
-  .hero .plateglow{animation:mm-rise .7s cubic-bezier(.16,.84,.34,1) both}
-  .hero .wm{animation:mm-rise .7s cubic-bezier(.16,.84,.34,1) .10s both}
-  .hero h1{animation:mm-rise .7s cubic-bezier(.16,.84,.34,1) .18s both}
-  .hero .sub{animation:mm-rise .7s cubic-bezier(.16,.84,.34,1) .26s both}
-  .hero .cta{animation:mm-rise .7s cubic-bezier(.16,.84,.34,1) .34s both}
+  .hero .plateglow{animation:mm-lift .7s cubic-bezier(.16,.84,.34,1) both}
+  .hero .wm{animation:mm-lift .7s cubic-bezier(.16,.84,.34,1) .10s both}
+  .hero h1{animation:mm-lift .7s cubic-bezier(.16,.84,.34,1) .18s both}
+  .hero .sub{animation:mm-lift .7s cubic-bezier(.16,.84,.34,1) .26s both}
+  .hero .cta{animation:mm-lift .7s cubic-bezier(.16,.84,.34,1) .34s both}
   .hero .fine{animation:mm-fade .9s ease .52s both}
 
   /* ---- O cromo pega luz. Uma vez na entrada, e de vez em

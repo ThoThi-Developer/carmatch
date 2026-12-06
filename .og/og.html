@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<!-- Fonte da imagem de prévia /og.png (WhatsApp, redes). Gerar de novo:
+     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars \
+       --window-size=1200,630 --screenshot=og.png .og/og.html
+     Esta pasta começa com ponto: a .vercelignore não a publica. -->
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=block" rel="stylesheet">
+<style>
+:root{
+  --chrome-plate:linear-gradient(180deg,#FFFFFF 0%,#F2EDE9 13%,#C6BDB7 31%,#6E6560 44%,#554D48 50%,#9A918B 57%,#EFEAE6 71%,#FFFFFF 85%,#8C837D 100%);
+  --chrome-letter:linear-gradient(180deg,#FFFFFF 0%,#E6E0DB 34%,#A79E98 50%,#CFC7C1 60%,#FFFFFF 86%,#9A918B 100%);
+  --red-grad:linear-gradient(180deg,#FF5A50 0%,#EA352C 22%,#C42019 56%,#7E110D 100%);
+  --silver:#DAD2CD;
+  --red:#C42019;        /* a vermelha DA MARCA — só sobre fundo escuro */
+  --red-text:#8E1D18;   /* vermelha de TIPO sobre fundo claro (6,8:1 no papel) */
+  --ink:#141110;        /* quase-preto quente — nunca #000 */
+  --plate:#0D0A09;
+  --paper:#F1EDEA;      /* branco-quente — nunca #FFF */
+  --steel:#9A928C;
+  --line:rgba(20,17,16,.12);
+  --line-dark:rgba(241,237,234,.14);
+  --font:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --col:1120px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:630px;overflow:hidden}
+body{font-family:var(--font);-webkit-font-smoothing:antialiased;
+     background:radial-gradient(120% 120% at 50% 0%,#221C1A 0%,#0A0807 70%);color:var(--paper);
+     display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+/* ---- Wordmark: uma palavra, sem espaço. "Match" cromo/tinta,
+       "Motors" vermelho. Nunca trocados. Skew de 9° no conjunto. ---- */
+.wm{display:inline-flex;align-items:center;transform:skewX(-9deg);
+    font-weight:800;font-stretch:104%;letter-spacing:-.032em;line-height:1;white-space:nowrap}
+.wm .a{color:var(--ink)}
+.wm .b{color:var(--red-text)}
+.on-dark .wm .a,.wm.on-dark .a{color:#EDE7E4;background-image:var(--chrome-letter);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.on-dark .wm .b,.wm.on-dark .b{color:var(--red);background-image:var(--red-grad);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+
+.on-dark .wm .a,.wm.on-dark .a{color:#EDE7E4;background-image:var(--chrome-letter);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.on-dark .wm .b,.wm.on-dark .b{color:var(--red);background-image:var(--red-grad);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.mark-big{width:230px;margin-bottom:30px}
+.wm{font-size:58px;margin-bottom:30px}
+h1{font-size:64px;font-weight:800;line-height:1.06;letter-spacing:-.03em;max-width:17ch}
+</style></head>
+<body class="on-dark">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="cPlate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="13%" stop-color="#F2EDE9"/>
+      <stop offset="31%" stop-color="#C6BDB7"/><stop offset="44%" stop-color="#6E6560"/>
+      <stop offset="50%" stop-color="#554D48"/><stop offset="57%" stop-color="#9A918B"/>
+      <stop offset="71%" stop-color="#EFEAE6"/><stop offset="85%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#8C837D"/>
+    </linearGradient>
+    <linearGradient id="cLetter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="34%" stop-color="#E6E0DB"/>
+      <stop offset="50%" stop-color="#A79E98"/><stop offset="60%" stop-color="#CFC7C1"/>
+      <stop offset="86%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#9A918B"/>
+    </linearGradient>
+    <linearGradient id="cRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF5A50"/><stop offset="22%" stop-color="#EA352C"/>
+      <stop offset="56%" stop-color="#C42019"/><stop offset="100%" stop-color="#7E110D"/>
+    </linearGradient>
+    <linearGradient id="cSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".34"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <g id="mmGlyph"><path d="M0 56 V0 H14 L31 26 L48 0 H62 V56 H48 V22 L31 46 L14 22 V56 Z"/></g>
+  </defs>
+</svg>
+<svg class="mark-big" viewBox="0 0 200 130" role="img" aria-label="MatchMotors">
+  <rect x="4" y="4" width="192" height="122" rx="24" fill="url(#cPlate)"/>
+  <rect x="9" y="9" width="182" height="112" rx="20" fill="none" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="2"/>
+  <rect x="21" y="21" width="158" height="88" rx="12" fill="#0D0A09"/>
+  <rect x="21" y="21" width="158" height="30" rx="12" fill="url(#cSheen)"/>
+  <g transform="translate(35 37)" fill="url(#cLetter)"><use href="#mmGlyph"/></g>
+  <g transform="translate(103 37)" fill="url(#cRed)"><use href="#mmGlyph"/></g>
+</svg>
+<div class="wm on-dark"><span class="a">Match</span><span class="b">Motors</span></div>
+<h1>Seu carro, na busca de outra loja.</h1>
+</body></html>
