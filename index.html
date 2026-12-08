@@ -577,6 +577,11 @@ header.mm-stuck{box-shadow:0 10px 30px -22px rgba(20,17,16,.75);
             modelo à mão, no cadastro e na edição. Sem o modelo da tabela, o carro entra nos
             matches pelo nome — e o app avisa: escrito diferente da tabela, ele pode não casar
             com as buscas, que usam os nomes da FIPE.</p></div></div>
+        <div class="step"><div class="n">✓</div><div>
+          <h3>O preço é você quem escolhe</h3>
+          <p>O preço de venda começa vazio, com “Usar a FIPE” ao lado para preencher num
+            toque. Quando o ano tem mais de uma versão na tabela, o app mostra o valor de cada
+            uma e você escolhe.</p></div></div>
       </div>
     </div>
     <div>
@@ -596,9 +601,8 @@ header.mm-stuck{box-shadow:0 10px 30px -22px rgba(20,17,16,.75);
     <div>
       <p class="eyebrow">04 — O match</p>
       <h2>A nota é a mesma para a rede inteira.</h2>
-      <p class="lead">Os pesos não são configuráveis por loja, de propósito: um match é
-        entre DUAS lojas, e peso por loja faria a mesma dupla pontuar diferente dos dois
-        lados. O que conta é isto:</p>
+      <p class="lead">Um match é entre DUAS lojas, e as duas veem a mesma nota: ela nasce
+        com os pesos da rede, iguais para todo mundo. O que conta é isto:</p>
       <div class="bars">
         <div class="bar"><span>Modelo</span><span class="t"><i style="width:100%"></i></span><span class="v">40</span></div>
         <div class="bar"><span>Preço</span><span class="t"><i style="width:87.5%"></i></span><span class="v">35</span></div>
@@ -609,6 +613,9 @@ header.mm-stuck{box-shadow:0 10px 30px -22px rgba(20,17,16,.75);
         match — no máximo aparece como alternativa. Um sedã para quem pediu SUV fica de fora;
         carroceria igual ainda soma um bônus pequeno. Um X1 não é um X5 só porque as duas
         são BMW.</p>
+      <p class="lead" style="margin-top:16px;font-size:16px">Na sua loja, o dono ou o gerente
+        pode mudar quanto vale cada item. Isso muda a nota que a sua loja vê e a ordem da sua
+        lista. A outra loja continua vendo a nota da rede.</p>
     </div>
     <div>
       <div class="card">
@@ -649,29 +656,45 @@ header.mm-stuck{box-shadow:0 10px 30px -22px rgba(20,17,16,.75);
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5h4l3 3"/><path d="M21 9.5h-4l-3 3"/><path d="M10 12.5l1.3 1.3a1.9 1.9 0 0 0 2.7 0"/><path d="M7 9.5 9.5 7a2 2 0 0 1 2.8 0L14 8.7"/><path d="M17 9.5 14.5 7"/><path d="M5 9.5v6.5M19 9.5v6.5"/></svg></div>
         <h3>Interesse, reserva e venda</h3>
         <p>No estoque da rede, um toque avisa a loja dona que você tem interesse — ou já
-          reserva o carro. Depois, confirmar a venda e registrar a comissão, com quem fez e
-          quando.</p></div>
+          reserva o carro. Do match, “Reservar para” já vem com o nome do seu cliente. Depois,
+          qualquer vendedor da loja registra a venda e a comissão, com quem fez e quando.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.4 2"/></svg></div>
         <h3>O que fazer agora</h3>
         <p>Follow-up do dia, match sem contato há dois dias, carro parado há mais de 60 dias
-          e intenção vencendo — na primeira tela, em ordem.</p></div>
+          e intenção vencendo — todas na primeira tela, em ordem, e cada uma abre no lugar
+          certo.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6.5v13a1 1 0 0 0 1 1h17"/><path d="M7 10.5l4 4 3-3 5 5"/><path d="M19 12.5v4h-4"/></svg></div>
         <h3>Carro parado, com o porquê</h3>
         <p>O app não manda baixar preço no escuro: quando tem FIPE, ele compara e diz se o
           preço explica a parada — ou se o problema são as fotos.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3-3"/><path d="M20 16H7l3 3"/></svg></div>
-        <h3>Proposta com carro na troca</h3>
-        <p>Valor oferecido e o carro do cliente na troca, com a FIPE de referência. A loja
-          dona aceita ou recusa no app, e a proposta fica no histórico do match.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.6a4.3 4.3 0 0 1 5 4.9"/></svg></div>
+        <h3>Quem procura o seu carro</h3>
+        <p>No lado Venda, cada comprador mostra em que pé está a conversa, com o seu histórico
+          e as suas notas, que a outra loja não vê. Quando ela fecha o negócio, o carro aparece
+          em “Venda a registrar”.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M8.5 11h5"/></svg></div>
         <h3>Quase o carro</h3>
         <p>Mesmo modelo, outra versão ou outro ano: não é match, mas é a alternativa mais
           próxima — e as duas lojas são avisadas antes de o cliente desistir.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11"/><path d="M8 7.5l4-4 4 4"/><path d="M6.5 11H6a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2h-.5"/></svg></div>
+        <h3>Compartilhe o carro</h3>
+        <p>Até 5 fotos e o texto do carro, sem placa nem dado de cliente, prontos para o
+          WhatsApp e o Telegram. O convite da equipe vai pelo mesmo caminho.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8.5 15l2.2 2.2 4.8-4.7"/></svg></div>
+        <h3>Intenção sem retrabalho</h3>
+        <p>Escolha os anos primeiro e veja só as versões que existem neles. Cliente que já
+          tem a mesma intenção? Ao salvar, o app pergunta se atualiza a que existe.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></div>
+        <h3>Mudou de ideia?</h3>
+        <p>Volte a anunciar um carro, desfaça uma venda registrada por engano ou volte uma
+          intenção para Ativa. Nada fica preso num toque errado.</p></div>
     </div>
     <p class="lead" style="margin-top:28px;font-size:16px">E ainda: preço sob consulta (na
       rede aparece “Sob consulta”, nunca R$ 0), relatório do mês com ranking de vendedores
-      (exportável), o histórico de cada cliente num lugar só e a fila de follow-ups de cada
-      vendedor.</p>
+      (exportável) — e cada vendedor vê o próprio, com a posição dele em vendas —, o
+      histórico de cada cliente num lugar só, a fila de follow-ups de cada vendedor e
+      planilha que deixa de fora a placa que já está na rede. Quando algo não carrega, o app
+      avisa: nunca mostra um zero que não é verdade.</p>
   </div>
 </section>
 
@@ -820,8 +843,9 @@ header.mm-stuck{box-shadow:0 10px 30px -22px rgba(20,17,16,.75);
       <details><summary>Como funciona a nota do match?</summary>
         <p>Modelo vale 40, preço 35 e ano 25. Marca, carroceria e ano são exigência: não
           casando, o carro não vira match (no máximo, alternativa). Carroceria igual soma um
-          bônus pequeno. Carro sob consulta tem o preço comparado pela FIPE. Os pesos são os
-          mesmos para toda a rede e não são configuráveis por loja.</p></details>
+          bônus pequeno. Carro sob consulta tem o preço comparado pela FIPE. A nota da rede usa
+          os mesmos pesos para todas as lojas. O dono ou o gerente pode ajustar os pesos da
+          própria loja: muda a nota e a ordem que a loja dele vê, nunca a da outra loja.</p></details>
       <details><summary>E o carro que a loja não anuncia com preço?</summary>
         <p>Cadastre como “Sob consulta”, no cadastro ou na edição. Na rede ele aparece
           assim — nunca como R$ 0. No match, o preço é comparado pela tabela FIPE do carro;
