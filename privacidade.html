@@ -344,8 +344,9 @@
       <ul>
         <li><strong>Dados cadastrais pessoais:</strong> nome completo, endereço de email e telefone do responsável pela conta na loja.</li>
         <li><strong>Dados da pessoa jurídica:</strong> CNPJ, razão social, nome fantasia, endereço comercial e cidade de operação.</li>
-        <li><strong>Dados de uso da plataforma:</strong> veículos cadastrados no estoque (marca, modelo, ano, quilometragem, preço, câmbio, combustível), fotos dos veículos enviadas pela loja, intenções de compra registradas e matches gerados pelo algoritmo.</li>
+        <li><strong>Dados de uso da plataforma:</strong> veículos cadastrados no estoque (placa, marca, modelo, ano, quilometragem, preço, câmbio, combustível), fotos dos veículos enviadas pela loja, intenções de compra registradas e matches gerados pelo algoritmo.</li>
         <li><strong>Dados de clientes da loja (opcionais):</strong> nome e contato (telefone/email) do cliente final vinculado a um veículo ou intenção de compra, quando informados pela loja. Esses dados são privados de cada loja: nunca são exibidos a outras lojas da rede nem utilizados pelo MatchMotors para qualquer outra finalidade. A loja é responsável por obter o consentimento do seu cliente para esse registro (LGPD art. 7º).</li>
+        <li><strong>Consultas e importações:</strong> a placa digitada para consulta, o texto das buscas feitas com inteligência artificial e o endereço do site ou a planilha usados para importar o estoque.</li>
         <li><strong>Dados técnicos:</strong> token de dispositivo para envio de notificações push, endereço IP de acesso, timestamps de criação e atualização de registros, e logs de sessão para fins de segurança.</li>
       </ul>
       <p>Não coletamos dados sensíveis conforme definição do art. 5º, II da LGPD.</p>
@@ -385,7 +386,20 @@
       </p>
       <ul>
         <li><strong>Entre lojas na plataforma:</strong> quando ocorre um match, as lojas envolvidas visualizam apenas o nome da loja parceira, a cidade e o canal de contato comercial (email ou telefone da loja) cadastrado no perfil público. Dados pessoais do responsável pela conta não são expostos automaticamente.</li>
-        <li><strong>Provedores de infraestrutura:</strong> utilizamos a Supabase (PostgreSQL gerenciado) para armazenamento de dados. A Supabase atua como operadora de dados conforme LGPD, sob contrato de proteção de dados adequado.</li>
+        <li><strong>Fornecedores que operam o serviço:</strong> tratam dados em nosso nome, só para a função descrita:
+          <ul>
+            <li><strong>Supabase:</strong> banco de dados, login, fotos dos veículos e funções do servidor.</li>
+            <li><strong>Vercel:</strong> hospedagem deste site e do painel web.</li>
+            <li><strong>Apple:</strong> envio das notificações push (token do dispositivo e texto da notificação).</li>
+            <li><strong>Resend:</strong> envio dos emails da plataforma (endereço do destinatário e conteúdo da mensagem).</li>
+            <li><strong>Anthropic:</strong> busca e importação com inteligência artificial. Recebe o texto da busca digitado pelo usuário e, na importação, o endereço e o conteúdo da página do site da loja.</li>
+            <li><strong>API Brasil e PlacaAPI:</strong> consulta de veículo pela placa. Recebem a placa consultada.</li>
+            <li><strong>BrasilAPI:</strong> conferência do CNPJ e do CEP digitados no cadastro da loja.</li>
+            <li><strong>Tabela FIPE (Parallelum):</strong> consulta de marca, modelo, ano e preço de referência. Não recebe dado pessoal.</li>
+            <li><strong>Google Fonts:</strong> este site carrega as fontes de letra a partir do Google, que recebe o endereço IP de quem visita a página.</li>
+          </ul>
+          Alguns desses fornecedores podem tratar dados fora do Brasil. Nesses casos a transferência segue o art. 33 da LGPD.
+        </li>
         <li><strong>Processador de pagamentos:</strong> as assinaturas são contratadas e cobradas exclusivamente pela Apple, por meio de compra dentro do aplicativo (App Store). O MatchMotors não coleta nem armazena dados de cartão de crédito; recebemos da Apple apenas a confirmação da assinatura ativa e o identificador da transação, necessários para liberar o plano contratado. O tratamento dos dados de pagamento é regido pela política de privacidade da Apple.</li>
         <li><strong>Autoridades públicas:</strong> quando exigido por ordem judicial, regulatória ou legal devidamente fundamentada.</li>
       </ul>
@@ -431,8 +445,8 @@
       <p>Adotamos medidas técnicas e organizacionais adequadas para proteger os dados pessoais contra acesso não autorizado, perda, alteração ou destruição:</p>
       <ul>
         <li><strong>Banco de dados:</strong> Supabase com PostgreSQL, Row Level Security (RLS) habilitado — cada loja acessa apenas seus próprios dados e os dados de match autorizados.</li>
-        <li><strong>Transmissão:</strong> todos os dados são transmitidos com criptografia TLS 1.3. Conexões sem HTTPS são rejeitadas.</li>
-        <li><strong>Autenticação:</strong> tokens de sessão com expiração automática. Suporte a autenticação de dois fatores (2FA) para contas administradoras.</li>
+        <li><strong>Transmissão:</strong> todos os dados trafegam por conexão criptografada (HTTPS). Conexões sem HTTPS são rejeitadas.</li>
+        <li><strong>Autenticação:</strong> tokens de sessão com expiração automática.</li>
         <li><strong>Acesso interno:</strong> princípio do menor privilégio — membros da equipe ThoThi Technologies acessam apenas os dados necessários para suporte técnico e correção de incidentes.</li>
       </ul>
       <p>Em caso de incidente de segurança que resulte em risco ou dano relevante aos titulares, notificaremos a ANPD e os titulares afetados no prazo legal.</p>
@@ -442,7 +456,7 @@
     <div class="legal-section">
       <h2><span class="sec-num">09</span> Cookies e rastreamento</h2>
       <p>
-        O MatchMotors utiliza apenas <strong>cookies de sessão</strong> estritamente necessários para manter o estado de autenticação do usuário enquanto ele navega na plataforma. Esses cookies são apagados automaticamente ao encerrar a sessão.
+        Este site não grava cookies. O painel web guarda a <strong>sessão de login</strong> no armazenamento do próprio navegador, apenas para manter o usuário conectado; ela é apagada ao sair da conta.
       </p>
       <p>
         <strong>Não utilizamos</strong> cookies de terceiros, pixels de rastreamento, scripts de análise comportamental (ex.: Google Analytics, Meta Pixel) ou qualquer tecnologia de identificação que persista entre sessões para fins publicitários ou de perfil.
